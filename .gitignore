@@ -1,0 +1,58 @@
+# ---------------------------------------------------------------- Python / tooling
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# ---------------------------------------------------------------- editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# ---------------------------------------------------------------- secrets
+# Modal credentials live in ~/.modal.toml (outside the repo); never commit tokens.
+.env
+.env.*
+*.pem
+hf_token*
+
+# ---------------------------------------------------------------- large artefacts (live on the Modal Volumes)
+# Model weights, optimizer states and checkpoints: download with `modal volume get` when needed.
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+**/checkpoints/
+**/best/
+**/final/
+**/huggingface/
+# Retrieval assets (~80 GB) belong on the search-r1-wiki Volume only.
+*.index
+wiki-18.jsonl*
+part_a?
+# Prepared datasets (regenerate with `modal run modal_app.py::prepare_data`).
+datasets/
+data/*.jsonl
+
+# ---------------------------------------------------------------- results
+# Kept on purpose (small, part of the deliverables):
+#   eval/<name>/summary.json + records.jsonl        per-question Bamboogle records
+#   runs/<run>/{config,deviations,param_counts,retriever}.json, metrics.jsonl, trajectories/
+#   figures such as curves.png
+# Mock-retriever evaluations are not results.
+eval/*-MOCK/
+# Local scratch.
+scratch/
+tmp/
+*.log
+
+# ---------------------------------------------------------------- course material (kept locally, not published)
+Week-8-RL-Assignment-Guide.md

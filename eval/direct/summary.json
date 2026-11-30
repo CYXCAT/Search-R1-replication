@@ -1,0 +1,26 @@
+{
+  "name": "direct",
+  "mode": "direct",
+  "data_file": "/data/datasets/bamboogle.jsonl",
+  "n": 125,
+  "correct": 6,
+  "em": 0.048,
+  "em_str": "0.048 (6/125)",
+  "substring_em": 0.064,
+  "answer_rate": 1.0,
+  "mean_searches": 0.0,
+  "elapsed_s": 0.4156491756439209,
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "adapter": null,
+  "settings": {
+    "temperature": 0.0,
+    "max_turns": 4,
+    "max_response_length": 500,
+    "max_obs_length": 500,
+    "max_context_length": 4096,
+    "topk": 3,
+    "mode": "direct",
+    "adapter": null
+  }
+}
